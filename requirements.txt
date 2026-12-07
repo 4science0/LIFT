@@ -1,0 +1,10 @@
+torch
+lightning
+torchmetrics
+numpy
+scipy
+pandas
+rdkit
+openbabel-wheel
+tqdm
+ase

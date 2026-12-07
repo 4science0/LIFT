@@ -1,0 +1,7 @@
+{
+  "D_MODEL": 512,
+  "LR": 0.0001,
+  "EQUIVARIANT_OT": true,
+  "SCALE_OT": false,
+  "CUDA_VISIBLE_DEVICES": "0"
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.git/
+TensorBoard/
+models/
+checkpoints/
+oracle_logs/
+*.ckpt
